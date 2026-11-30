@@ -9,9 +9,7 @@ I am a Computer Science graduate from LNCT University with prior experience as a
 ## Tech Stack & Tools
 
 * **Data & Languages:** Python, SQL, C, Java, Data Analysis, KPI & Dashboard Design
-* **Systems & DevOps:** Linux (Ubuntu, CentOS), Bash/Shell Scripting, Git, Docker, Slurm
-* **Cloud & Security:** AWS (EC2, S3, Lambda), Firewall Configuration, Network Security & Auditing
-
+* **Systems & DevOps:** Linux (Ubuntu, CentOS), Bash/Shell Scripting, Git, Docker.
 ---
 
 ## Highlighted Work & Projects
@@ -24,10 +22,6 @@ I am a Computer Science graduate from LNCT University with prior experience as a
 
 * **Linux & DevOps Automation Project**  
   Developing automated system administration, containerization, and deployment workflows on Linux environments.
-
-* **Cybersecurity Audit & Network Security Design**  
-  Conducted attack surface analysis and designed hybrid VPN/IAP access models and web filtering policies (Cisco NetAcad).
-
 ---
 
 ## Currently Working On
@@ -39,8 +33,8 @@ I am a Computer Science graduate from LNCT University with prior experience as a
 
 ## Connect
 
-* **LinkedIn:** https://www.linkedin.com/in/aditya-giri
-* **Email:** aditya.giri@example.com
+* **LinkedIn:** https://www.linkedin.com/in/aditya-giri-267675285/
+* **Email:** adityagiri410@gmail.com
 
 <!---
 Adityagiri007/Adityagiri007 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
